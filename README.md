@@ -1,21 +1,22 @@
-# The Lantern Keeper
+# lantern-keeper
 
-A point-and-click tale of one evening, one lamp, and one little boat.
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/Heru1933/lantern-keeper/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/Heru1933/lantern-keeper/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
-Mara, apprentice keeper of a clockwork lighthouse, must light the great lamp before the
-storm takes the little fishing boat outside the window. One room, one evening: click the
-things that glow, talk to the cat, and work the four-step chain — drawer, music box,
-lamp, door.
+The Lantern Keeper — a point-and-click tale of one evening, one lamp, and one little boat. Mara, apprentice keeper of a clockwork lighthouse, must light the great lamp before the storm takes the little fishing boat. Find the brass key, wake the music box, catch the firefly's light, and light the lamp.
 
-- Painted scene, drawn entirely with canvas gradients and shapes (no image files)
-- Six hotspots, a two-object satchel, dialogue, and a four-step puzzle chain
-- Synthesized WebAudio chimes only (no audio files)
-- Title / play / paused / over screens; fastest finish saved in the browser
+One room, one evening: a painted scene drawn entirely with canvas gradients and shapes (no image files), six hotspots, a two-object satchel, dialogue with the cat, and a four-step puzzle chain — drawer, music box, lamp, door. Synthesized WebAudio chimes only (no audio files). Title / play / paused / over screens; fastest finish saved in the browser.
 
-Play it: serve `game/` with any static server and open `index.html`, or run
-`node serve.ts` and open http://localhost:8080.
+## Run it
 
-Screenshots are staged with `?shot=start|play|lit|end&seed=1` — each one plays the real
-rules forward with real clicks at real hotspot coordinates.
+```sh
+python3 -m http.server 8000 --directory game
+# open http://localhost:8000/ in a desktop browser and click the things that glow
+```
 
-Built for the make.fun competition `best-point-and-click-game-20261206-2000`.
+Screenshots are staged with `?shot=start|play|lit|end&seed=1` — each one plays the real rules forward with real clicks at real hotspot coordinates.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
